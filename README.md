@@ -1,0 +1,1 @@
+full-stack doctor appointment web app built with the MERN stack, featuring patient, doctor, and admin logins. It supports online booking, profile management, and secure payments via Stripe and Razorpay.
